@@ -327,7 +327,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
             <rect x="10" y="12" width="22" height="16" rx="2" fill="#3b82f6" stroke="#1d4ed8" />
             <circle cx="21" cy="20" r="3" fill="#ffffff" />
             <text x="44" y="20" font-family="'Segoe UI', Tahoma, sans-serif" font-size="11" font-weight="bold" fill="#0f172a">Workgroup</text>
-            <text x="44" y="32" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">27 Followers</text>
+            <text x="44" y="32" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">28 Followers</text>
           </g>
         </g>
       </g>
@@ -1121,6 +1121,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="201" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="216" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="223" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="238" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="245" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
@@ -1133,11 +1134,6 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <rect x="304" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="326" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="326" y1="110" x2="346" y2="110" stroke="#ffffff" stroke-width="2" />
-          <line x1="326" y1="110" x2="326" y2="130" stroke="#ffffff" stroke-width="2" />
-          <polygon points="332,114 340,118 332,122" fill="#ff0000" />
-          <line x1="332" y1="114" x2="332" y2="127" stroke="#000000" stroke-width="1.5" />
-          <rect x="330" y="125" width="8" height="2" fill="#000000" />
         
           <rect x="348" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="355" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
@@ -1151,7 +1147,6 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="421" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="436" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="443" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="458" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="465" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
@@ -1219,7 +1214,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="443" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
         
           <rect x="458" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="465" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
+          <text x="465" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="84" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="91" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
@@ -1287,11 +1282,13 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <rect x="396" y="169" width="8" height="2" fill="#000000" />
         
           <rect x="414" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="421" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="436" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="443" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="458" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="465" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="84" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="91" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
@@ -1409,7 +1406,6 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="443" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="458" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="465" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="84" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="91" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
@@ -1471,13 +1467,13 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="443" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="458" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="465" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
+          <text x="465" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
         </g>
 
         <!-- Bottom Game Stats Caption -->
         <text x="266" y="230" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#1e293b" text-anchor="middle">
-          🏆 Victory! 1206 Annual Commits Swept without detonating bugs.
+          🏆 Victory! 1209 Annual Commits Swept without detonating bugs.
         </text>
       </g>
     </svg>
