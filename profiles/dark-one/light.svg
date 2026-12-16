@@ -327,7 +327,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
             <rect x="10" y="12" width="22" height="16" rx="2" fill="#3b82f6" stroke="#1d4ed8" />
             <circle cx="21" cy="20" r="3" fill="#ffffff" />
             <text x="44" y="20" font-family="'Segoe UI', Tahoma, sans-serif" font-size="11" font-weight="bold" fill="#0f172a">Workgroup</text>
-            <text x="44" y="32" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">28 Followers</text>
+            <text x="44" y="32" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">27 Followers</text>
           </g>
         </g>
       </g>
@@ -1115,11 +1115,6 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="157" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="172" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="172" y1="110" x2="192" y2="110" stroke="#ffffff" stroke-width="2" />
-          <line x1="172" y1="110" x2="172" y2="130" stroke="#ffffff" stroke-width="2" />
-          <polygon points="178,114 186,118 178,122" fill="#ff0000" />
-          <line x1="178" y1="114" x2="178" y2="127" stroke="#000000" stroke-width="1.5" />
-          <rect x="176" y="125" width="8" height="2" fill="#000000" />
         
           <rect x="194" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="201" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
@@ -1132,12 +1127,12 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <rect x="260" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="282" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="289" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="304" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="311" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="326" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="333" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="348" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="355" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
@@ -1146,14 +1141,15 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="377" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="392" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="399" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="414" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="421" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="436" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="443" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="458" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="465" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="84" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="91" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
@@ -1218,6 +1214,11 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="443" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="458" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <line x1="458" y1="132" x2="478" y2="132" stroke="#ffffff" stroke-width="2" />
+          <line x1="458" y1="132" x2="458" y2="152" stroke="#ffffff" stroke-width="2" />
+          <polygon points="464,136 472,140 464,144" fill="#ff0000" />
+          <line x1="464" y1="136" x2="464" y2="149" stroke="#000000" stroke-width="1.5" />
+          <rect x="462" y="147" width="8" height="2" fill="#000000" />
         
           <rect x="84" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <line x1="84" y1="154" x2="104" y2="154" stroke="#ffffff" stroke-width="2" />
@@ -1279,7 +1280,6 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <rect x="352" y="169" width="8" height="2" fill="#000000" />
         
           <rect x="370" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="377" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="392" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="399" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
@@ -1393,6 +1393,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="333" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
         
           <rect x="348" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="355" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="370" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="377" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
@@ -1404,13 +1405,9 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="421" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="436" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="443" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="458" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="458" y1="198" x2="478" y2="198" stroke="#ffffff" stroke-width="2" />
-          <line x1="458" y1="198" x2="458" y2="218" stroke="#ffffff" stroke-width="2" />
-          <polygon points="464,202 472,206 464,210" fill="#ff0000" />
-          <line x1="464" y1="202" x2="464" y2="215" stroke="#000000" stroke-width="1.5" />
-          <rect x="462" y="213" width="8" height="2" fill="#000000" />
         
           <rect x="84" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="91" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
@@ -1466,13 +1463,10 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="399" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="414" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="421" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="436" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="436" y1="220" x2="456" y2="220" stroke="#ffffff" stroke-width="2" />
-          <line x1="436" y1="220" x2="436" y2="240" stroke="#ffffff" stroke-width="2" />
-          <polygon points="442,224 450,228 442,232" fill="#ff0000" />
-          <line x1="442" y1="224" x2="442" y2="237" stroke="#000000" stroke-width="1.5" />
-          <rect x="440" y="235" width="8" height="2" fill="#000000" />
+          <text x="443" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="458" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
@@ -1480,7 +1474,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
 
         <!-- Bottom Game Stats Caption -->
         <text x="266" y="230" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#1e293b" text-anchor="middle">
-          🏆 Victory! 1202 Annual Commits Swept without detonating bugs.
+          🏆 Victory! 1225 Annual Commits Swept without detonating bugs.
         </text>
       </g>
     </svg>
