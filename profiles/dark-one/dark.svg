@@ -500,7 +500,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
                         📁 Block-This
                       </text>
                       <text x="10" y="44" font-family="'Comic Sans MS', cursive" font-size="10.5" fill="#78350f">
-                        Extensão para bloquear YouTube
+                        Browser extension to block add
                       </text>
                       <polygon points="20,65 24,73 33,73 26,79 29,88 20,83 12,88 15,79 8,73 17,73" fill="#eab308" stroke="#ca8a04" />
                       <text x="38" y="80" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#b45309">
@@ -820,7 +820,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
                 <g transform="translate(14, 48)">
                   <rect x="0" y="-12" width="221" height="22" rx="2" fill="#1e3a8a" />
                   <text x="8" y="3" font-family="'Segoe UI', Tahoma, sans-serif" font-size="10.5" font-weight="bold" fill="#ffffff">
-                    1. Track 01 - JavaScript Code Engine.mp3
+                    1. Track 01 - HTML Code Engine.mp3
                   </text>
                   <text x="166" y="3" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">
                     320 kbps
@@ -830,7 +830,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
                 <g transform="translate(14, 74)">
                   <rect x="0" y="-12" width="221" height="22" rx="2" fill="transparent" />
                   <text x="8" y="3" font-family="'Segoe UI', Tahoma, sans-serif" font-size="10.5" font-weight="normal" fill="#cbd5e1">
-                    2. Track 02 - Vue Code Engine.mp3
+                    2. Track 02 - JavaScript Code Engine.mp3
                   </text>
                   <text x="166" y="3" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">
                     320 kbps
@@ -850,7 +850,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
                 <g transform="translate(14, 126)">
                   <rect x="0" y="-12" width="221" height="22" rx="2" fill="transparent" />
                   <text x="8" y="3" font-family="'Segoe UI', Tahoma, sans-serif" font-size="10.5" font-weight="normal" fill="#cbd5e1">
-                    4. Track 04 - HTML Code Engine.mp3
+                    4. Track 04 - Vue Code Engine.mp3
                   </text>
                   <text x="166" y="3" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">
                     320 kbps
@@ -1123,6 +1123,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="223" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
         
           <rect x="238" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="245" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="260" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
@@ -1132,7 +1133,6 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="311" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="326" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="333" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="348" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="355" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
@@ -1149,7 +1149,6 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="443" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="458" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="465" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="84" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="91" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
@@ -1193,6 +1192,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <rect x="308" y="147" width="8" height="2" fill="#000000" />
         
           <rect x="326" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="333" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="348" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="355" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
@@ -1290,6 +1290,11 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <rect x="436" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="458" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <line x1="458" y1="154" x2="478" y2="154" stroke="#ffffff" stroke-width="2" />
+          <line x1="458" y1="154" x2="458" y2="174" stroke="#ffffff" stroke-width="2" />
+          <polygon points="464,158 472,162 464,166" fill="#ff0000" />
+          <line x1="464" y1="158" x2="464" y2="171" stroke="#000000" stroke-width="1.5" />
+          <rect x="462" y="169" width="8" height="2" fill="#000000" />
         
           <rect x="84" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="91" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
@@ -1393,7 +1398,6 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="333" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
         
           <rect x="348" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="355" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="370" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="377" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
@@ -1408,6 +1412,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
           <text x="443" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="458" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="465" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="84" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="91" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
@@ -1474,7 +1479,7 @@ Computer engineering</text><text y="48" font-family="'Segoe UI', Tahoma, sans-se
 
         <!-- Bottom Game Stats Caption -->
         <text x="266" y="230" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#1e293b" text-anchor="middle">
-          🏆 Victory! 1225 Annual Commits Swept without detonating bugs.
+          🏆 Victory! 1230 Annual Commits Swept without detonating bugs.
         </text>
       </g>
     </svg>
